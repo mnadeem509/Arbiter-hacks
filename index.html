@@ -6,9 +6,9 @@
 body{font-family:Arial;text-align:center;background:#f0f8ff;margin:0}
 .top{background:#2a00ff;color:white;padding:30px}
 .box{background:white;padding:20px;margin:15px;border-radius:15px}
-button{background:#2a00ff;color:white;padding:12px 20px;border:none;border-radius:10px;font-size:16px}
 input{padding:12px;width:80%;border-radius:10px;border:1px solid #ccc;font-size:16px}
-.item{background:#eef2ff;padding:10px;margin:8px;border-radius:10px;text-align:left}
+.item{background:#eef2ff;padding:12px;margin:8px;border-radius:10px;text-align:left;display:block;text-decoration:none;color:black}
+.item b{color:#2a00ff}
 </style>
 </head>
 <body>
@@ -21,15 +21,16 @@ input{padding:12px;width:80%;border-radius:10px;border:1px solid #ccc;font-size:
 <div class="box">
 <h2>What Are You Looking For?</h2>
 <input type="text" id="search" onkeyup="mySearch()" placeholder="Type School, Hospital, Shop...">
+<p>Tap on any place to open Map</p>
 </div>
 
 <div class="box" id="list">
-<div class="item"><b>Govt High School Depalpur</b><br>School - Main Bazaar Road</div>
-<div class="item"><b>City Public School Depalpur</b><br>School - Near Bus Stand</div>
-<div class="item"><b>Tehsil Headquarters Hospital Depalpur</b><br>Hospital - Hospital Road</div>
-<div class="item"><b>Al-Shifa Medical Store</b><br>Shop - Main Bazaar</div>
-<div class="item"><b>Depalpur Bus Stand</b><br>Bus Timing - Morning 7 AM to Night 9 PM</div>
-<div class="item"><b>National Book Shop</b><br>Shop - Near School Road</div>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Govt+High+School+Depalpur"><b>Govt High School Depalpur</b><br>School - Main Bazaar Road<br>Tap to Open Map</a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=City+Public+School+Depalpur"><b>City Public School Depalpur</b><br>School - Near Bus Stand<br>Tap to Open Map</a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Tehsil+Headquarters+Hospital+Depalpur"><b>Tehsil Headquarters Hospital Depalpur</b><br>Hospital - Hospital Road<br>Tap to Open Map</a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Al-Shifa+Medical+Store+Depalpur"><b>Al-Shifa Medical Store</b><br>Shop - Main Bazaar<br>Tap to Open Map</a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=Depalpur+Bus+Stand"><b>Depalpur Bus Stand</b><br>Bus Timing - Morning 7 AM to Night 9 PM<br>Tap to Open Map</a>
+<a class="item" href="https://www.google.com/maps/search/?api=1&query=National+Book+Shop+Depalpur"><b>National Book Shop</b><br>Shop - Near School Road<br>Tap to Open Map</a>
 </div>
 
 <div class="box">
